@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env.example
+README.md
+.DS_Store
+*.log
+node_modules
+vendor
+.vscode
+.idea
